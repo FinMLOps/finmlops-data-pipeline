@@ -23,7 +23,7 @@ cd "$PROJECT_DIR"
 export PATH=/opt/venv/bin:$PATH
 if [ "$AUTO_SNAPSHOT" != "true" ]; then echo "AUTO_SNAPSHOT is off, skipping"; exit 0; fi
 if [ "$(git rev-parse --abbrev-ref HEAD)" != "main" ]; then echo "not on main, skipping"; exit 0; fi
-if git diff --quiet -- data/raw.dvc dvc.lock; then echo "data unchanged, nothing to publish"; exit 0; fi
+if git diff --quiet HEAD -- data/raw.dvc dvc.lock; then echo "data unchanged, nothing to publish"; exit 0; fi
 ORIGIN="https://x-access-token:${GITHUB_TOKEN}@github.com/FinMLOps/finmlops-data-pipeline.git"
 dvc push
 git commit -m "Data snapshot {{ data_interval_start.strftime('%Y-%m-%d') }} (automated)" -- data/raw.dvc dvc.lock
