@@ -5,9 +5,9 @@ stages:
     deps:
     - path: data/raw
       hash: md5
-      md5: 1c43cfa86fd3fb918c671b026a7d838a.dir
-      size: 42171103
-      nfiles: 1288
+      md5: f86b46e565e9a3ad1934c36f5e7d9ab7.dir
+      size: 42700718
+      nfiles: 1315
     - path: scripts/config.py
       hash: md5
       md5: 912e4906e7e4bc08e18e940ead54feba
@@ -19,5 +19,5 @@ stages:
     outs:
     - path: data/processed/news.parquet
       hash: md5
-      md5: ee502d2d0f0d3116383ed0ee2f2379d2
-      size: 12595845
+      md5: 5a170ac25f23a6b14dcf4d9b6d9cb778
+      size: 12807036
