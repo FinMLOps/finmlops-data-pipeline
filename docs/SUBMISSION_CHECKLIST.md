@@ -243,7 +243,7 @@ Apart from that, we couldn't find a kind of bias that would actually apply unles
 
 ## What comes next: the model
 
-This repo stops at a clean, validated and versioned `news.parquet`. The model work happens in our [finmlops-model](https://github.com/aayamrajshakya/finmlops-model) repo, which pulls a specific version of the data with DVC.
+This repo stops at a clean, validated and versioned `news.parquet`. The model work happens in our [finmlops-model-dev](https://github.com/aayamrajshakya/finmlops-model-dev) repo, which pulls a specific version of the data with DVC.
 
 ### Scaling down the scope: sentiment, not stock price movement
 
