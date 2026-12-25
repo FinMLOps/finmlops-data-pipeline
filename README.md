@@ -1,6 +1,6 @@
 # FinMLOps Data Pipeline
 
-[![pytest](https://github.com/FinMLOps/finmlops-data-pipeline/actions/workflows/pytest.yml/badge.svg?branch=main)](https://github.com/FinMLOps/finmlops-data-pipeline/actions/workflows/pytest.yml)
+[![pytest](https://github.com/aayamrajshakya/finmlops-data-pipeline/actions/workflows/pytest.yml/badge.svg?branch=main)](https://github.com/aayamrajshakya/finmlops-data-pipeline/actions/workflows/pytest.yml)
 
 This is the data pipeline for our FinMLOps project. It pulls financial news for the Magnificent 7 (AAPL, MSFT, NVDA, GOOGL, META, AMZN, TSLA) from the Finnhub and Marketaux APIs, checks the raw data with TensorFlow Data Validation, and cleans it into a single Parquet file that we'll later use for sentiment modeling. Airflow runs the whole thing on a schedule inside Docker.
 
@@ -61,7 +61,7 @@ You need Docker with Compose, `make`, and free API keys for [Finnhub](https://fi
 **1. Clone the repo and make your `.env`** (this won't touch an existing one):
 
 ```bash
-git clone https://github.com/FinMLOps/finmlops-data-pipeline.git
+git clone https://github.com/aayamrajshakya/finmlops-data-pipeline.git
 cd finmlops-data-pipeline
 [ -f .env ] || cp .env.example .env
 ```

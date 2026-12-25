@@ -52,7 +52,7 @@ git checkout main && uv run dvc checkout   # back to the latest
 
 **Get the data on a new machine:**
 ```bash
-git clone https://github.com/FinMLOps/finmlops-data-pipeline.git
+git clone https://github.com/aayamrajshakya/finmlops-data-pipeline.git
 cd finmlops-data-pipeline
 uv sync
 gcloud auth application-default login   # the account that has access to the bucket
